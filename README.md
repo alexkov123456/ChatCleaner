@@ -1,31 +1,144 @@
-# ChatCleaner
+<p align="center">
+  <img src="extension/icon128.png" width="110" alt="ChatCleaner Logo">
+</p>
 
-[Русская инструкция](README.ru.md) · [Privacy](PRIVACY.md) · [Release guide](RELEASE.md)
+<h1 align="center">ChatCleaner</h1>
 
-**Microsoft Edge • 3.2.4 beta • Russian and English ChatGPT interfaces**
+<p align="center">
+  <strong>Clean up your ChatGPT conversations in just a few clicks.</strong>
+</p>
 
-Search and review chats in one panel. Select ordinary chats in bulk, browse project groups by name, or unlock individual project chats. Project protection starts on and file deletion starts off.
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-3.2.4%20Beta-00796B?style=flat-square" alt="Version">
+  <img src="https://img.shields.io/badge/Microsoft%20Edge-Supported-0078D7?style=flat-square" alt="Edge">
+  <img src="https://img.shields.io/badge/Price-Free-22A06B?style=flat-square" alt="Free">
+  <img src="https://img.shields.io/badge/Languages-EN%20%7C%20RU-64748B?style=flat-square" alt="Languages">
+</p>
 
-## Install locally
+<p align="center">
+  <a href="https://github.com/alexkov123456/ChatCleaner/releases">
+    <img src="https://img.shields.io/badge/Download-ChatCleaner-00796B?style=for-the-badge&logo=github&logoColor=white" alt="Download ChatCleaner">
+  </a>
+</p>
 
-1. Download the Edge ZIP from Releases if available. Extract it to a permanent folder. For a source checkout, use the `extension` folder directly.
-2. Open `edge://extensions/`, enable Developer mode, choose **Load unpacked** and select the folder containing `manifest.json`.
-3. Open chatgpt.com with the sidebar expanded, then click ChatCleaner. Pin it from the extensions menu for quick access.
+<p align="center">
+  <strong>English</strong> ·
+  <a href="README.ru.md">Русский</a> ·
+  <a href="PRIVACY.md">Privacy Policy</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/alexkov123456/ChatCleaner/issues">Report a Bug</a>
+</p>
 
-## Before deleting
+---
 
-Use English or Russian menus. The panel detects the page language at launch. Open **Refresh list** to scan the sidebar. The scan can miss unloaded conversations. Groups are inferred from URLs. Review each title, including selections hidden by a filter or a collapsed group.
+## About
 
-**Review selection** shows the final selection. The red button starts irreversible deletion and automatically confirms each dialog. Keep the tab active. Esc stops future actions. It cannot undo requests already sent. If file handling is unclear, the extension skips the chat or stops. A disappearance from the sidebar is not server-side verification. Refresh the page to check.
+ChatCleaner is a free, lightweight browser extension for Microsoft Edge that helps you organize and delete unwanted ChatGPT conversations.
+
+Find conversations, select multiple chats and review your selection before deleting them.
+
+## Features
+
+| Feature | Description |
+|---|---|
+| 🗑️ Bulk deletion | Delete multiple selected conversations |
+| 🔍 Smart search | Find conversations by title |
+| 🛡️ Project protection | Project conversations are protected by default |
+| 📁 File management | Optionally delete associated files when supported |
+| ✅ Selection review | Review selected chats before deletion |
+| 🔄 Refresh | Reload the conversation list and titles |
+| 🌐 Multilingual | English and Russian interface |
+| 🛑 Stop control | Press Esc to stop further deletion actions |
+| 🆓 Free | No subscription required |
+
+## Installation
+
+### Microsoft Edge
+
+1. Download the extension ZIP from [Releases](https://github.com/alexkov123456/ChatCleaner/releases).
+2. Extract the ZIP into a permanent folder.
+3. Open `edge://extensions/` in Microsoft Edge.
+4. Enable **Developer mode**.
+5. Click **Load unpacked**.
+6. Select the folder containing `manifest.json`.
+7. Open [ChatGPT](https://chatgpt.com/).
+8. Pin ChatCleaner to your browser toolbar for quick access.
+
+If you download the repository source code, select the `extension` folder during installation.
+
+## How to use
+
+1. Open ChatGPT and expand the sidebar.
+2. Click the ChatCleaner extension icon.
+3. Refresh the conversation list.
+4. Search for and select unwanted conversations.
+5. Review your selection carefully.
+6. Confirm deletion.
+
+> [!WARNING]
+> Deletion is permanent. Review all selected conversations, including those hidden by filters or collapsed groups.
+> Once started, ChatCleaner automatically confirms individual deletion dialogs.
+> Pressing Esc stops further actions but cannot undo requests already sent.
+
+## Privacy
+
+- No additional account required.
+- No advertising or analytics built into the extension.
+- Preferences and custom labels are stored locally in your browser.
+- ChatCleaner operates through the ChatGPT web interface.
+- File deletion is disabled by default.
+
+Read the full [Privacy Policy](PRIVACY.md).
+
+## Compatibility
+
+| Platform | Status |
+|---|---|
+| Microsoft Edge | ✅ Tested |
+| Google Chrome | 🧪 Not yet verified |
+| Firefox | ❌ Not supported |
+
+Supported ChatGPT interface languages: English and Russian.
+
+## Known limitations
+
+ChatCleaner depends on the ChatGPT web interface. Changes to the website may affect functionality.
+
+- Conversations that have not loaded may be missing.
+- Project grouping is inferred from conversation URLs.
+- Keep the ChatGPT tab active during deletion.
+- If file handling cannot be confirmed, the extension skips the conversation or stops.
+- Refresh ChatGPT after deletion to verify the results.
 
 ## Development
 
-Run `python build.py` from the repository root with Python 3.10+ and Node.js 20+. No npm install is required. The build runs simulated tests and creates an upload ZIP in `dist/`. GitHub Actions also produces a build artifact. Test in Edge before releasing.
+Requirements:
 
-Independent community project. No affiliation with OpenAI or Microsoft. Changes to ChatGPT can break this UI automation.
+- Python 3.10+
+- Node.js 20+
 
-Use Back or Esc during review to change the selection. You can also switch file deletion on or off directly in review. After the batch starts, Esc only stops future steps.
+Run the following command from the repository root:
 
-The header selector switches between Auto, Русский and English. It remembers your choice on this site. Panel language does not change which ChatGPT menus are supported.
+    python build.py
 
-Keep the sidebar visible. Refresh list temporarily expands collapsed Recents and restores the section after scanning. Reviewed batches can also reopen Recents.
+The build runs automated tests and creates an extension ZIP in the `dist` folder.
+
+No npm installation is required.
+
+## Feedback & Support
+
+Found a bug or have an idea for a new feature?
+
+[Open an issue](https://github.com/alexkov123456/ChatCleaner/issues)
+
+If you find ChatCleaner useful, consider giving this repository a ⭐.
+
+---
+
+<p align="center">
+  Developed by <strong>AK Digital</strong>
+</p>
+
+<p align="center">
+  ChatCleaner is an independent project and is not affiliated with, endorsed by, or sponsored by OpenAI.
+</p>
