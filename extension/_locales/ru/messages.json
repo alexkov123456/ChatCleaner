@@ -1,0 +1,14 @@
+{
+  "description": {
+    "message": "Выбор и удаление переписок на chatgpt.com. Поиск, группировка по проектам и управление удалением файлов."
+  },
+  "openPanel": {
+    "message": "Открыть ChatCleaner"
+  },
+  "closePanel": {
+    "message": "Закрыть ChatCleaner"
+  },
+  "refreshTab": {
+    "message": "Обнови вкладку ChatGPT и нажми ещё раз"
+  }
+}

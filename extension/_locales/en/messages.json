@@ -1,0 +1,14 @@
+{
+  "description": {
+    "message": "Review and delete selected chats on chatgpt.com. Search, project groups and optional file deletion."
+  },
+  "openPanel": {
+    "message": "Open ChatCleaner"
+  },
+  "closePanel": {
+    "message": "Close ChatCleaner"
+  },
+  "refreshTab": {
+    "message": "Refresh the ChatGPT tab and try again"
+  }
+}
