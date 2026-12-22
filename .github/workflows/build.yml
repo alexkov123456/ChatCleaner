@@ -1,0 +1,19 @@
+name: Check and package
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ChatCleaner-Edge
+          path: dist/*.zip
